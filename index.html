@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИИ-агенты: рост в коде и за его пределами</title>
+<meta name="description" content="Сводка открытых данных на декабрь 2026 года: как быстро растут ИИ-агенты в разработке и за её пределами.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <span class="brand">ИИ-агенты · 2026</span>
+    <nav aria-label="Разделы">
+      <a href="#code">В коде</a>
+      <a href="#capabilities">Способности</a>
+      <a href="#beyond">Не только код</a>
+      <a href="#caveats">Оговорки</a>
+      <a href="#sources">Источники</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="eyebrow">Сводка открытых данных · декабрь 2026</p>
+    <h1>ИИ-<span class="accent">агенты</span>: рост в коде и за его пределами</h1>
+    <p class="lead">Сколько работы в разработке уже начинают агенты, как долго они способны работать без человека и что происходит за пределами программирования. Только цифры из открытых источников, со ссылками и оговорками.</p>
+  </section>
+
+  <section class="grid tiles" aria-label="Главные цифры">
+    <div class="card tile">
+      <div class="label">Pull request'ов на GitHub начато агентами</div>
+      <div class="value">&gt;40%</div>
+      <div class="note">сентябрь 2026 · в марте было 17%</div>
+    </div>
+    <div class="card tile">
+      <div class="label">Горизонт задач агентов удваивается каждые</div>
+      <div class="value">3,6 мес.</div>
+      <div class="note">METR, ноябрь 2026 · 95% ДИ 2,1–4,9 мес.</div>
+    </div>
+    <div class="card tile">
+      <div class="label">Годовая выручка Cursor (run-rate)</div>
+      <div class="value">$4 млрд</div>
+      <div class="note">июнь 2026 · в январе 2025 было $100 млн</div>
+    </div>
+    <div class="card tile">
+      <div class="label">Разработчиков используют ИИ-инструменты</div>
+      <div class="value">83%</div>
+      <div class="note">Stack Overflow, 2026 · в 2023 было 44%</div>
+    </div>
+  </section>
+
+  <!-- ============ В КОДЕ ============ -->
+  <section id="code">
+    <h2>В коде</h2>
+    <p class="section-lead">За полгода доля pull request'ов, начатых агентами, выросла более чем вдвое, а выручка инструментов для ИИ-разработки считается уже миллиардами.</p>
+
+    <div class="grid two">
+
+      <div class="card">
+        <h3>Пользуются всё больше, доверяют меньше</h3>
+        <p class="sub">Доля разработчиков, % · Stack Overflow Developer Survey, 2023–2026</p>
+        <svg viewBox="0 0 520 270" role="img" aria-labelledby="so-t so-d">
+          <title id="so-t">Использование ИИ-инструментов и доверие к точности ИИ</title>
+          <desc id="so-d">Использование выросло с 44% в 2023 году до 83% в 2026. Доверие к точности снизилось с 42% в 2023 до 33% в 2025.</desc>
+          <g class="gridline">
+            <line x1="48" x2="500" y1="220" y2="220"/>
+            <line x1="48" x2="500" y1="170" y2="170"/>
+            <line x1="48" x2="500" y1="120" y2="120"/>
+            <line x1="48" x2="500" y1="70" y2="70"/>
+            <line x1="48" x2="500" y1="20" y2="20"/>
+          </g>
+          <g class="tick" text-anchor="end">
+            <text x="40" y="224">0%</text>
+            <text x="40" y="174">25%</text>
+            <text x="40" y="124">50%</text>
+            <text x="40" y="74">75%</text>
+            <text x="40" y="24">100%</text>
+          </g>
+          <g class="tick" text-anchor="middle">
+            <text x="60" y="244">2023</text>
+            <text x="200" y="244">2024</text>
+            <text x="340" y="244">2025</text>
+            <text x="480" y="244">2026</text>
+          </g>
+          <polyline class="line s2" points="60,136 200,134 340,154"/>
+          <polyline class="line s1" points="60,132 200,96 340,62 480,54"/>
+          <g class="dot s2">
+            <circle cx="60" cy="136" r="5"><title>Доверяют точности, 2023: 42%</title></circle>
+            <circle cx="200" cy="134" r="5"><title>Доверяют точности, 2024: 43%</title></circle>
+            <circle cx="340" cy="154" r="5"><title>Доверяют точности, 2025: 33%</title></circle>
+          </g>
+          <g class="dot s1">
+            <circle cx="60" cy="132" r="5"><title>Используют ИИ, 2023: 44%</title></circle>
+            <circle cx="200" cy="96" r="5"><title>Используют ИИ, 2024: 62%</title></circle>
+            <circle cx="340" cy="62" r="5"><title>Используют ИИ, 2025: 79%</title></circle>
+            <circle cx="480" cy="54" r="5"><title>Используют ИИ, 2026: 83%</title></circle>
+          </g>
+          <text class="val" x="480" y="40" text-anchor="middle">83%</text>
+          <text class="val" x="340" y="176" text-anchor="middle">33%</text>
+        </svg>
+        <ul class="legend">
+          <li><span class="swatch s1"></span>Используют ИИ-инструменты</li>
+          <li><span class="swatch s2"></span>Доверяют точности ИИ</li>
+        </ul>
+        <details>
+          <summary>Данные таблицей</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Год</th><th class="num">Используют</th><th class="num">Доверяют точности</th></tr></thead>
+              <tbody>
+                <tr><td>2023</td><td class="num">44%</td><td class="num">42%</td></tr>
+                <tr><td>2024</td><td class="num">62%</td><td class="num">43%</td></tr>
+                <tr><td>2025</td><td class="num">79%</td><td class="num">33%</td></tr>
+                <tr><td>2026</td><td class="num">83%</td><td class="num">—*</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fine">* В 2026 году вопрос сформулирован иначе: 48% доверяют результату, когда его легко проверить. С прошлыми годами это значение напрямую не сравнивается.</p>
+        </details>
+      </div>
+
+      <div class="card">
+        <h3>Cursor: от $100 млн до $4 млрд за 17 месяцев</h3>
+        <p class="sub">Годовая выручка (run-rate), млрд $ · сообщения СМИ, январь 2025 – июнь 2026</p>
+        <svg viewBox="0 0 520 270" role="img" aria-labelledby="cu-t cu-d">
+          <title id="cu-t">Годовая выручка Cursor, run-rate</title>
+          <desc id="cu-d">Рост с 0,1 млрд долларов в январе 2025 до 4 млрд долларов в июне 2026.</desc>
+          <g class="gridline">
+            <line x1="48" x2="500" y1="220" y2="220"/>
+            <line x1="48" x2="500" y1="170" y2="170"/>
+            <line x1="48" x2="500" y1="120" y2="120"/>
+            <line x1="48" x2="500" y1="70" y2="70"/>
+            <line x1="48" x2="500" y1="20" y2="20"/>
+          </g>
+          <g class="tick" text-anchor="end">
+            <text x="40" y="224">0</text>
+            <text x="40" y="174">1</text>
+            <text x="40" y="124">2</text>
+            <text x="40" y="74">3</text>
+            <text x="40" y="24">4</text>
+          </g>
+          <g class="tick" text-anchor="middle">
+            <text x="60" y="244">янв 25</text>
+            <text x="183.5" y="244">июн 25</text>
+            <text x="307.1" y="244">ноя 25</text>
+            <text x="381.2" y="244">фев 26</text>
+            <text x="480" y="244">июн 26</text>
+          </g>
+          <polygon class="area s1" points="60,215 183.5,195 307.1,170 381.2,120 480,20 480,220 60,220"/>
+          <polyline class="line s1" points="60,215 183.5,195 307.1,170 381.2,120 480,20"/>
+          <g class="dot s1">
+            <circle cx="60" cy="215" r="5"><title>Январь 2025: $0,1 млрд</title></circle>
+            <circle cx="183.5" cy="195" r="5"><title>Июнь 2025: $0,5 млрд</title></circle>
+            <circle cx="307.1" cy="170" r="5"><title>Ноябрь 2025: $1 млрд</title></circle>
+            <circle cx="381.2" cy="120" r="5"><title>Февраль 2026: $2 млрд</title></circle>
+            <circle cx="480" cy="20" r="5"><title>Июнь 2026: $4 млрд</title></circle>
+          </g>
+          <text class="val" x="466" y="25" text-anchor="end">$4 млрд</text>
+        </svg>
+        <details>
+          <summary>Данные таблицей</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Дата</th><th class="num">Run-rate</th></tr></thead>
+              <tbody>
+                <tr><td>Январь 2025</td><td class="num">$100 млн</td></tr>
+                <tr><td>Июнь 2025</td><td class="num">$500 млн</td></tr>
+                <tr><td>Ноябрь 2025</td><td class="num">$1 млрд</td></tr>
+                <tr><td>Февраль 2026</td><td class="num">$2 млрд</td></tr>
+                <tr><td>Июнь 2026</td><td class="num">$4 млрд</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fine">Это пересчёт текущей выручки на год по сообщениям прессы, а не аудированная отчётность.</p>
+        </details>
+      </div>
+
+    </div>
+
+    <div class="card">
+      <h3>GitHub: агенты стали обычным участником репозитория</h3>
+      <p class="sub">GitHub Octoverse 2026</p>
+      <div class="grid facts">
+        <div class="fact"><div class="fact-value">17% → &gt;40%</div><div class="fact-label">доля pull request'ов, начатых агентами, с марта по сентябрь 2026</div></div>
+        <div class="fact"><div class="fact-value">55%</div><div class="fact-label">пользователей Copilot применяли агентные функции</div></div>
+        <div class="fact"><div class="fact-value">+230%</div><div class="fact-label">рост использования облачного агента Copilot за год</div></div>
+        <div class="fact"><div class="fact-value">90%</div><div class="fact-label">pull request'ов с участием агентов смёржены в течение двух недель</div></div>
+      </div>
+    </div>
+
+    <div class="grid two">
+      <div class="card">
+        <h3>Главные инструменты</h3>
+        <p class="sub">Сообщения компаний и прессы, конец 2026</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Продукт</th><th>Выручка (run-rate)</th><th>Пользователи</th></tr></thead>
+            <tbody>
+              <tr><td>Cursor</td><td>около $4 млрд</td><td>более 1 млн платящих</td></tr>
+              <tr><td>Claude Code</td><td>более $2,5 млрд</td><td>не раскрывается</td></tr>
+              <tr><td>GitHub Copilot</td><td>не раскрывается; оценки $1–2 млрд</td><td>50 млн всего, 4,7 млн платных</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Сколько кода пишет ИИ в самих компаниях</h3>
+        <p class="sub">Публичные заявления компаний</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Компания</th><th>Заявленная доля</th></tr></thead>
+            <tbody>
+              <tr><td>Anthropic</td><td>более 80% смёрженного кода написано Claude (2026)</td></tr>
+              <tr><td>Google</td><td>75% нового кода сгенерировано ИИ и одобрено инженерами (2026)</td></tr>
+              <tr><td>Microsoft</td><td>около 20–30% кода в части репозиториев (более ранняя оценка)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine">Компании считают по-разному, поэтому сравнивать эти цифры между собой нельзя.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ СПОСОБНОСТИ ============ -->
+  <section id="capabilities">
+    <h2>Способности</h2>
+    <p class="section-lead">Растёт не только использование, но и длина задач, которые агент доводит до конца сам.</p>
+
+    <div class="grid two">
+      <div class="card">
+        <h3>Горизонт задач: от 3 до 20 часов</h3>
+        <p class="sub">50%-горизонт, часы · METR, обновление за IV квартал 2026 (наборы TH1.1 и TH2)</p>
+        <div class="bars">
+          <div class="bar-row"><span class="bar-name">GPT-5</span><span class="track"><span class="fill" style="width:15%" title="GPT-5: 3,0 ч"></span></span><span class="bar-val">3,0 ч</span></div>
+          <div class="bar-row"><span class="bar-name">Claude Opus 4.5</span><span class="track"><span class="fill" style="width:23%" title="Claude Opus 4.5: 4,6 ч"></span></span><span class="bar-val">4,6 ч</span></div>
+          <div class="bar-row"><span class="bar-name">Claude Opus 4.7</span><span class="track"><span class="fill" style="width:42%" title="Claude Opus 4.7: 8,4 ч"></span></span><span class="bar-val">8,4 ч</span></div>
+          <div class="bar-row"><span class="bar-name">Claude Opus 5</span><span class="track"><span class="fill" style="width:99.5%" title="Claude Opus 5: 19,9 ч"></span></span><span class="bar-val">19,9 ч</span></div>
+        </div>
+        <p class="fine">50%-горизонт — длительность задачи (по времени работы человека), которую модель завершает с вероятностью 50%. Показаны четыре модели, по которым удалось найти значения; список не полный. Оценка удвоения: каждые 3,6 месяца (около 110 дней), 95% доверительный интервал 2,1–4,9 месяца.</p>
+      </div>
+
+      <div class="card">
+        <h3>SWE-bench Verified: лучший результат по годам</h3>
+        <p class="sub">Доля решённых задач, % · агрегаторы лидербордов, 2024–2026</p>
+        <div class="bars">
+          <div class="bar-row"><span class="bar-name">2024 · GPT-4o</span><span class="track"><span class="fill" style="width:31%" title="2024, GPT-4o: 31%"></span></span><span class="bar-val">31%</span></div>
+          <div class="bar-row"><span class="bar-name">2025 · Claude Opus 4.5</span><span class="track"><span class="fill" style="width:76.7%" title="2025, Claude Opus 4.5: 76,7%"></span></span><span class="bar-val">76,7%</span></div>
+          <div class="bar-row"><span class="bar-name">2026 · Claude Opus 4.7</span><span class="track"><span class="fill" style="width:83.5%" title="2026, Claude Opus 4.7: 83,5%"></span></span><span class="bar-val">83,5%</span></div>
+        </div>
+        <p class="fine">Результат зависит от обвязки вокруг модели и от того, чей лидерборд смотреть; в отдельных отчётах за 2026 год встречаются более высокие цифры. Рост замедляется, потому что бенчмарк близок к насыщению.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ НЕ ТОЛЬКО КОД ============ -->
+  <section id="beyond">
+    <h2>Не только код</h2>
+    <p class="section-lead">За пределами разработки агенты внедряются медленнее: рынок измеряется миллиардами, но масштабируют агентов пока меньше половины компаний.</p>
+
+    <div class="grid two">
+      <div class="card">
+        <h3>Кто масштабирует агентов</h3>
+        <p class="sub">Доля организаций, % · McKinsey, The State of AI, 2026</p>
+        <div class="bars">
+          <div class="bar-row"><span class="bar-name">Крупные компании</span><span class="track"><span class="fill" style="width:40%" title="Крупные компании: 40%"></span></span><span class="bar-val">40%</span></div>
+          <div class="bar-row"><span class="bar-name">Небольшие организации</span><span class="track"><span class="fill" style="width:22%" title="Небольшие организации: 22%"></span></span><span class="bar-val">22%</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Рынок и прогнозы</h3>
+        <p class="sub">Оценки аналитиков, 2026</p>
+        <div class="grid facts">
+          <div class="fact"><div class="fact-value">$8,5–11,6 млрд</div><div class="fact-label">оценка рынка ИИ-агентов в 2026 году; с учётом корпоративного софта со встроенными агентами оценки намного выше</div></div>
+          <div class="fact"><div class="fact-value">до 40%</div><div class="fact-label">корпоративных приложений будут включать специализированных агентов к концу 2026 года (прогноз Gartner)</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ОГОВОРКИ ============ -->
+  <section id="caveats">
+    <h2>Оговорки</h2>
+    <div class="card">
+      <ul class="plain">
+        <li><strong>Выручка — это run-rate.</strong> Цифры Cursor и Claude Code получены пересчётом текущей выручки на год и взяты из прессы, а не из аудированной отчётности.</li>
+        <li><strong>Доли кода несравнимы.</strong> Google, Anthropic и Microsoft по-разному определяют «код, написанный ИИ».</li>
+        <li><strong>Горизонт METR — оценка с широким интервалом.</strong> Удвоение каждые 3,6 месяца имеет 95% доверительный интервал от 2,1 до 4,9 месяца и измерено на наборах задач METR, а не на реальной работе.</li>
+        <li><strong>SWE-bench насыщается.</strong> Цифры зависят от источника и обвязки, поэтому ряд по годам показывает порядок величин, а не точные значения.</li>
+        <li><strong>Использование не равно доверию.</strong> По опросам Stack Overflow доверие к точности ИИ упало с 42% до 33% за 2023–2025 годы, пока использование росло.</li>
+        <li><strong>Часть цифр взята из вторичных источников.</strong> Сводка собрана по результатам веб-поиска; перед цитированием сверяйте значения с первоисточниками из списка ниже.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ ИСТОЧНИКИ ============ -->
+  <section id="sources">
+    <h2>Источники</h2>
+    <div class="card">
+      <ul class="plain sources">
+        <li>GitHub Octoverse 2026 — <a href="https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">github.blog</a></li>
+        <li>METR, обновление за IV квартал 2026 — <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">metr.org</a></li>
+        <li>Stack Overflow Developer Survey 2026, раздел об ИИ — <a href="https://survey.stackoverflow.co/2026/ai/data">survey.stackoverflow.co</a>; ретроспектива опросов — <a href="https://stackoverflow.blog/2026/10/01/a-look-back-before-we-look-forward-a-developer-survey-retrospective">stackoverflow.blog</a></li>
+        <li>Выручка Cursor — <a href="https://thenextweb.com/news/cursor-anysphere-2-billion-funding-50-billion-valuation-ai-coding">thenextweb.com</a>, <a href="https://aiwiki.ai/wiki/anysphere">aiwiki.ai</a></li>
+        <li>Рынок инструментов ИИ-разработки (Cursor, Claude Code, Copilot) — <a href="https://presenc.ai/research/ai-coding-agent-market-2026">presenc.ai</a>, <a href="https://axis-intelligence.com/github-copilot-statistics/">axis-intelligence.com</a></li>
+        <li>Доля кода, написанного ИИ, в компаниях — <a href="https://www.digitalapplied.com/blog/ai-share-of-own-work-tech-companies-disclosed-figures">digitalapplied.com</a>, <a href="https://sublimecoding.com/blog/how-much-code-is-written-by-ai">sublimecoding.com</a></li>
+        <li>SWE-bench Verified — <a href="https://benchgen.com/benchmarks/princeton-nlp-openai/swe-bench-verified">benchgen.com</a>, <a href="https://aiadoption.org/data/swe-bench-verified-top-models/">aiadoption.org</a>, <a href="https://intelligenceprogress.com/benchmarks/swe-bench-verified">intelligenceprogress.com</a></li>
+        <li>McKinsey, The State of AI — <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai">mckinsey.com</a></li>
+        <li>Рынок ИИ-агентов и прогноз Gartner — <a href="https://report-ai.org/reports/ai-agents-market-size/">report-ai.org</a>, <a href="https://prefactor.tech/learn/ai-agent-adoption-statistics">prefactor.tech</a>, <a href="https://www.hostinger.com/tutorials/agentic-ai-statistics/">hostinger.com</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap foot">
+  <p>Собрано 5 декабря 2026 года. Цифры взяты из открытых источников и поисковых сводок и могут устареть.</p>
+</footer>
+
+</body>
+</html>
